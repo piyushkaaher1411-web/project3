@@ -1,0 +1,177 @@
+.A{
+    background-color:lightblue;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-weight: bold;
+}
+.a button{
+    background-color: blue;
+    color: azure;
+}
+.aa{
+    color: blue;
+}
+.aaa img{
+    height: 200px;
+    width: 400px;
+     margin-top: -500px;
+    margin-left: 300px;
+    text-align: center;
+}
+.aaaa{
+    height: 140px;
+    width: 300px;
+     border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+    background-color:lightcyan;
+}
+.aaaaa{
+    height: 140px;
+    width: 300px;
+     border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+    background-color:lightcyan;
+}
+.aaaaaa{
+    height: 140px;
+    width: 300px; 
+    border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+    background-color:lightcyan;
+}
+.AA{
+     margin-left: 90px;
+    display: flex;
+    gap: 60px;
+}
+.C{
+    color: blue;
+}
+.cc{
+   height: 200px;
+    width: 300px;
+    border: 1px solid slategrey ;
+    border-radius: 5px; 
+    text-align: center;
+     background-color:lightcyan; 
+}
+.ccc{
+    height: 200px;
+    width: 300px;
+    border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+    background-color:lightcyan;
+}
+.cccc{
+    height: 200px;
+    width: 300px;
+    border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+    background-color:lightcyan;
+}
+.ccccc{
+    height: 200px;
+    width: 300px;
+    border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+     background-color:lightcyan;
+}
+.c{
+    margin-left: 20px;
+    display: flex;
+    gap: 60px;
+}
+.D button{
+   background-color: blue;
+   color: azure;
+   margin-left: 70px;
+}
+.d{
+    color: blue;
+    margin-left: 70px;
+}
+.b{
+    height: 350px;
+    width: 300px;
+    border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+     background-color: lightcyan;
+}
+.bb{
+    height: 350px;
+    width: 300px;
+    border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+     background-color: lightcyan;
+}
+.bbb{
+    height: 350px;
+    width: 350px;
+    border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+    background-color: lightcyan;
+}
+.bbbb{
+    height: 350px;
+    width: 300px;
+    border: 1px solid slategrey ;
+    border-radius: 5px;
+    text-align: center;
+     background-color: lightcyan;
+}
+.B{
+   margin-left: 20px;
+    display: flex;
+    gap: 40px; 
+}
+.b1{
+    background-color: blue;
+    color: azure;
+}
+.b2{
+    color: red;
+}
+.b img{
+    height: 150px;
+    width: 100px;
+}
+.bb img{
+    height: 150px;
+    width: 100px; 
+}
+.bbb img{
+     height: 150px;
+    width: 100px;
+}
+.bbbb img{
+    height: 150px;
+    width: 100px;
+}
+.CC img{
+    height: 200px;
+    width: 400px;
+     margin-top: -500px;
+    margin-left: 300px;
+    text-align: center;
+}
+.D img{
+    height: 200px;
+    width: 400px;
+     margin-top: -600px;
+    margin-left: 300px;
+    text-align: center;
+}
+.A1{
+    text-decoration:none ;
+    color: black;
+}
